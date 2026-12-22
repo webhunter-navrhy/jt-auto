@@ -1,6 +1,22 @@
 {
   "vehicles": [
     {
+      "id": "v1797928521484",
+      "title": "MAZDA CX-5 2.0i REVOLUTION",
+      "desc": "Led matrix, BOSE, navigace",
+      "description": "Led matrix, ventlilovaná sedadla, navigace\nAutomatická dvouzónová klimatizace, 6x airbag, Led matrix světlomety, led denní svícení, senzor deště+světel, Appelcarplay/Android auto, adaptivní tempomat, vyhřívaná kožená sedadla, ventilovaná přední sedadla, vyhřívaná zadní sedadla, prémiové audio BOSE, 19\" alu kola Mazda letní pneu, 17\" Alu kola Mazda zimní pneu, bluethoot handsfree, hlídání jízdy v pruhu, asistent rozjezdu v kopci, asistent nárazu, mrtvý úhel, 360 parkovací kamera, parkovací senzory vzadu+vpředu, palubní počítač......\n\nDovezeno z Holandska po 2. majiteli . NEHAVAROVÁNO, NELAKOVÁNO!!\n\nPravidelně servisováno pouze v autorizovaném servisu do 27.10.2025 v 79995 km .\n\nCebia report k dispozici\n\nV případě zájmu volejte 776 210 220 . Děkujeme",
+      "price": "489000,-",
+      "year": 2021,
+      "km": "91700",
+      "power": "121 kW",
+      "fuel": "Benzín",
+      "transmission": "Manuál",
+      "vin": "JMZKF6WE690108596",
+      "status": "Skladem",
+      "image": "assets/images/admin/v1797928521484_main.jpg",
+      "gallery": []
+    },
+    {
       "id": "v1797928029875",
       "title": "MAZDA CX-5 2.5i REVOLUTION",
       "desc": "Led matrix, ventlilovaná sedadla, navigace",
