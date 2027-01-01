@@ -1,11 +1,27 @@
 {
   "vehicles": [
     {
+      "id": "v1798815275667",
+      "title": "MAZDA CX-5 2.5i SPORTS-LINE",
+      "desc": "Full led, 360 kamera, navigace",
+      "description": "Automatická dvouzónová klimatizace, full led matrix světlomety, automatická dálková světla, led denní svícení, senzor deště, senzor světel, 6x airbag, vyhřívaná sedadla vpředu, prémiové audio BOSE, head-up display, 360 parkovací kamera, parkovací senzory vzadu+vpředu, 19\" alu kola Mazda, keyless-go, iso-fix, hlídání jízdního pruhu, asistent rozjezdu v kopci, hlídání mrtvého úhlu, DAB rádio, USB+AUX, čtení dopravních značek...",
+      "price": "459.000,-Kč",
+      "year": 2018,
+      "km": "96200 km",
+      "power": "143 kW",
+      "fuel": "Benzín",
+      "transmission": "Automat",
+      "vin": "JMZKF6WMA00751222",
+      "status": "Skladem",
+      "image": "assets/images/admin/v1798815275667_main.jpg",
+      "gallery": []
+    },
+    {
       "id": "v1798814763740",
       "title": "MAZDA CX-5 2.5i REVOLUTION",
       "desc": "Led Matrix, navigace, ventilovaná sedadla",
       "description": "Automatická dvouzónová sedadla, adaptivní tempomat, full led matrix světlomety, automatická dálková světla, led denní svícení, senzor deště, senzor světel, 6x airbag, Appelcarplay/Android auto, ventilovaná sedadla vpředu, vyhřívaná sedadla vzadu + vpředu, prémiové audio BOSE, head-up display, 360 parkovací kamera, parkovací senzory vzadu+vpředu, 19\" alu kola Mazda, keyless-go, iso-fix, hlídání jízdního pruhu, asistent rozjezdu v kopci, hlídání mrtvého úhlu, DAB rádio, USB+AUX, čtení dopravních značek, kožená sedadla.\n\nDovezeno z Německa po 1. majiteli. Servisní knížka\n\nV případě zájmu volejte 776 210 220",
-      "price": "449.000,- Kč",
+      "price": "459.000,- Kč",
       "year": 2019,
       "km": "80300 km",
       "power": "143 kW",
