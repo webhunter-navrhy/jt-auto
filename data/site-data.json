@@ -956,8 +956,8 @@
       "power": "90 kW",
       "fuel": "Benzín",
       "transmission": "Manuál",
-      "vin": "3MVDM6WE60E203050",
-      "status": "Skladem",
+      "vin": "",
+      "status": "Prodáno",
       "image": "assets/images/admin/v1791809623396_main.jpg",
       "gallery": [
         "assets/images/admin/v1791809623396_g0.jpg",
@@ -1023,7 +1023,8 @@
         "assets/images/admin/v1791809623396_g60.jpg",
         "assets/images/admin/v1791809623396_g61.jpg",
         "assets/images/admin/v1791809623396_g62.jpg"
-      ]
+      ],
+      "soldDate": "1. 1. 2027"
     },
     {
       "id": "v1791380598156",
