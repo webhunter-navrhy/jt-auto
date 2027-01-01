@@ -1257,7 +1257,7 @@
       "fuel": "Benzín",
       "transmission": "Manuál",
       "vin": "JMZGL697601548386",
-      "status": "Skladem",
+      "status": "Prodáno",
       "image": "assets/images/admin/v1791201586132_main.jpg",
       "gallery": [
         "assets/images/admin/v1791201586132_g0.jpg",
@@ -1328,7 +1328,8 @@
         "assets/images/admin/v1791201586132_g65.jpg",
         "assets/images/admin/v1791201586132_g66.jpg",
         "assets/images/admin/v1791201586132_g67.jpg"
-      ]
+      ],
+      "soldDate": "1. 1. 2027"
     },
     {
       "id": "v1790681515889",
@@ -2032,7 +2033,7 @@
       "fuel": "Benzín",
       "transmission": "Manuál",
       "vin": "TMBJM6NJ5GZ197332",
-      "status": "Skladem",
+      "status": "Prodáno",
       "image": "assets/images/admin/v782_main.jpg",
       "gallery": [
         "assets/images/admin/v782_g0.jpg",
@@ -2098,7 +2099,8 @@
         "assets/images/admin/v782_g60.jpg",
         "assets/images/admin/v782_g61.jpg",
         "assets/images/admin/v782_g62.jpg"
-      ]
+      ],
+      "soldDate": "1. 1. 2027"
     }
   ],
   "hero": {
