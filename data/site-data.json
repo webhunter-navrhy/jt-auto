@@ -966,7 +966,7 @@
       "fuel": "Benzín",
       "transmission": "Manuál",
       "vin": "JMZGL697601609264",
-      "status": "Skladem",
+      "status": "Prodáno",
       "image": "assets/images/admin/v1793611816695_main.jpg",
       "gallery": [
         "assets/images/admin/v1793611816695_g0.jpg",
@@ -1054,7 +1054,8 @@
         "assets/images/admin/v1793611816695_g82.jpg",
         "assets/images/admin/v1793611816695_g83.jpg",
         "assets/images/admin/v1793611816695_g84.jpg"
-      ]
+      ],
+      "soldDate": "2. 1. 2027"
     },
     {
       "id": "v1791973319775",
