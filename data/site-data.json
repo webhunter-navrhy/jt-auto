@@ -1339,7 +1339,7 @@
       "fuel": "Benzín",
       "transmission": "Manuál",
       "vin": "JMZGJ697671353827",
-      "status": "Prodáno",
+      "status": "Skladem",
       "image": "assets/images/admin/v1791289558726_main.jpg",
       "gallery": [
         "assets/images/admin/v1791289558726_g0.jpg",
@@ -1415,8 +1415,7 @@
         "assets/images/admin/v1791289558726_g70.jpg",
         "assets/images/admin/v1791289558726_g71.jpg",
         "assets/images/admin/v1791289558726_g72.jpg"
-      ],
-      "soldDate": "20. 10. 2026"
+      ]
     },
     {
       "id": "v1791201586132",
